@@ -1,0 +1,20 @@
+Sep 06 12:30:00 server sshd[10000]: Accepted password for user1 from 10.0.0.15 port 58300 ssh2
+Sep 06 12:30:05 server sshd[10001]: Accepted password for admin from 203.0.113.42 port 57665 ssh2
+Sep 06 12:30:08 server sshd[10002]: Accepted password for ubuntu from 192.168.1.50 port 47144 ssh2
+Sep 06 12:30:15 server sshd[10003]: Invalid user ubuntu from 203.0.113.42 port 48365
+Sep 06 12:30:04 server sshd[10004]: Failed password for root from 192.168.1.50 port 49322 ssh2
+Sep 06 12:30:20 server sshd[10005]: Failed password for invalid user ubuntu from 198.51.100.77 port 46522 ssh2
+Sep 06 12:30:24 server sshd[10006]: Failed password for invalid user root from 192.168.1.50 port 48760 ssh2
+Sep 06 12:30:14 server sshd[10007]: Accepted password for guest from 198.51.100.77 port 57880 ssh2
+Sep 06 12:30:32 server sshd[10008]: Failed password for invalid user admin from 172.16.0.5 port 59494 ssh2
+Sep 06 12:30:09 server sshd[10009]: Invalid user root from 198.51.100.77 port 55295
+Sep 06 12:30:30 server sshd[10010]: Failed password for ubuntu from 203.0.113.42 port 45962 ssh2
+Sep 06 12:30:33 server sshd[10011]: Accepted password for ubuntu from 203.0.113.42 port 56843 ssh2
+Sep 06 12:30:24 server sshd[10012]: Invalid user admin from 10.0.0.15 port 57391
+Sep 06 12:30:26 server sshd[10013]: Invalid user ubuntu from 198.51.100.77 port 45988
+Sep 06 12:30:28 server sshd[10014]: Accepted password for guest from 10.0.0.15 port 58289 ssh2
+Sep 06 12:31:00 server sshd[10015]: Failed password for invalid user user1 from 198.51.100.77 port 43211 ssh2
+Sep 06 12:30:48 server sshd[10016]: Accepted password for user1 from 192.168.1.50 port 40345 ssh2
+Sep 06 12:30:17 server sshd[10017]: Accepted password for root from 198.51.100.77 port 53116 ssh2
+Sep 06 12:31:30 server sshd[10018]: Failed password for admin from 198.51.100.77 port 46036 ssh2
+Sep 06 12:31:35 server sshd[10019]: Accepted password for ubuntu from 203.0.113.42 port 41840 ssh2
