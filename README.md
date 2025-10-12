@@ -44,3 +44,7 @@ Just run the program (in a virtaul environment if one was made)
 python main.py
 ```
 
+## Demo
+
+<img width="1107" height="583" alt="image" src="https://github.com/user-attachments/assets/10652afa-db38-4c8f-9da5-5bd25f8dc281" />
+
